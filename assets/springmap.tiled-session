@@ -1,0 +1,97 @@
+{
+    "activeFile": "assets.tsx",
+    "expandedProjectPaths": [
+        "Spring/SpringSet",
+        ".",
+        "Spring"
+    ],
+    "fileStates": {
+        "C:/Users/caede/Downloads/Spring.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/caede/OneDrive/Documents/SpringMapTiles/spritesheet.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/caede/OneDrive/Documents/SpringTiles/SpringGrass.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/caede/OneDrive/Documents/SpringTiles/SpringGrass2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/caede/OneDrive/Documents/SpringTiles/SpringSpruce.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Spring/SpringSet/SpringGrass.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Spring/SpringSet/SpringSet.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "SpringMap.tmx": {
+            "scale": 0.5996874999999999,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 639.4997394476289,
+                "y": 639.4997394476292
+            }
+        },
+        "SpringSet.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "map.tmx": {
+            "scale": 0.819375,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 480.2440884820748,
+                "y": 320.3661327231122
+            }
+        },
+        "untitled.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 182.5,
+                "y": 306.5
+            }
+        }
+    },
+    "last.imagePath": "H:/My Drive/Python/Wine Somelier/assets",
+    "map.height": 20,
+    "map.lastUsedFormat": "tmx",
+    "openFiles": [
+        "map.tmx",
+        "assets.tsx"
+    ],
+    "project": "springmap.tiled-project",
+    "recentFiles": [
+        "map.tmx",
+        "assets.tsx",
+        "SpringMap.tmx",
+        "Spring/SpringSet/SpringGrass.tsx",
+        "Spring/SpringSet/SpringSet.tsx",
+        "untitled.tmx",
+        "SpringSet.tsx",
+        "C:/Users/caede/OneDrive/Documents/SpringMapTiles/spritesheet.tsx",
+        "C:/Users/caede/OneDrive/Documents/SpringTiles/SpringSpruce.tsx",
+        "C:/Users/caede/OneDrive/Documents/SpringTiles/SpringGrass2.tsx",
+        "C:/Users/caede/OneDrive/Documents/SpringTiles/SpringGrass.tsx",
+        "C:/Users/caede/Downloads/Spring.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.type": 1
+}
